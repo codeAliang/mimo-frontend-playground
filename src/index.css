@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  min-height: 100vh;
+}
+
+textarea:focus {
+  outline: 2px solid #ff6900;
+  border-color: #ff6900;
+}
+
+button:hover:not(:disabled) {
+  background: #e55d00;
+}
